@@ -395,8 +395,6 @@ export default function Loader() {
               ))}
             </motion.div>
           </div>
-
-          
         </motion.div>
       )}
     </AnimatePresence>
