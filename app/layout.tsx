@@ -4,6 +4,7 @@ import "./globals.css";
 import {AuthProvider} from "@/components/providers/auth-provider";
 import {QueryProvider} from "@/components/providers/query-provider";
 import {Toaster} from "@/components/ui/toaster";
+import Loader from "@/components/Loader";
 
 const inter = Inter({subsets: ["latin"]});
 
@@ -59,6 +60,7 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
 			<body className={inter.className}>
 				<AuthProvider>
 					<QueryProvider>
+						<Loader/>
 						{children}
 						<Toaster />
 					</QueryProvider>
